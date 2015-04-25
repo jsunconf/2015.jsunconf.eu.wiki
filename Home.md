@@ -4,5 +4,8 @@ Welcome to the 2015.jsunconf.eu wiki!
    * [Samples from presentation](https://github.com/holisticon/holisticon.github.io/tree/master/presentations/jsunconf_galen/tests)
    * [Java Sample](https://github.com/holisticon/galen_samples)
    * [Spec DSL Documentation](http://galenframework.com/docs/reference-galen-spec-language-guide/)
+* [Making Noise with Web Audio and Web MIDI](http://slidr.io/halfbyte/making-noise-with-web-audio-and-web-midi)
+   * [Example Code on Github.com](https://github.com/halfbyte/mini_midi_demo)
+   * Please leave feedback (especially on how I could improve this talk) [in the issues](https://github.com/halfbyte/mini_midi_demo/issues). Thank you!
 
 Feel free to link your slides here!
