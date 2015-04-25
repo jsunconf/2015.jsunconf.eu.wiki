@@ -7,5 +7,9 @@ Welcome to the 2015.jsunconf.eu wiki!
 * [Making Noise with Web Audio and Web MIDI](http://slidr.io/halfbyte/making-noise-with-web-audio-and-web-midi)
    * [Example Code on Github.com](https://github.com/halfbyte/mini_midi_demo)
    * Please leave feedback (especially on how I could improve this talk) [in the issues](https://github.com/halfbyte/mini_midi_demo/issues). Thank you!
+* [Juice Shop - Hacking an intentionally insecure Javascript Web Application](http://bkimminich.github.io/juice-shop/#/)
+   * [Intro Slides](http://bkimminich.github.io/juice-shop/#/)
+   * [GitHub Project](https://github.com/bkimminich/juice-shop)
+   * [Web Application Security in a Nutshell](http://webappsec-nutshell.kimminich.de/#/)
 
 Feel free to link your slides here!
