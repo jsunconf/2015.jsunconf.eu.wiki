@@ -17,5 +17,7 @@ Welcome to the 2015.jsunconf.eu wiki!
    * [Presentation Examples (with Slides)](https://github.com/freiheit-com/famous-pony-examples)
    * [Example App](http://www.freiheit.com/pony)
    * [GitHub Repo of example app](https://github.com/freiheit-com/famous-pony-ride)
+* [Creative Coding - Martin Kleppe](https://speakerdeck.com/aemkei/creative-coding)
+
 
 Feel free to link your slides here!
