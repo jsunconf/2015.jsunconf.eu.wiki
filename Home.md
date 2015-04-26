@@ -18,6 +18,7 @@ Welcome to the 2015.jsunconf.eu wiki!
    * [Example App](http://www.freiheit.com/pony)
    * [GitHub Repo of example app](https://github.com/freiheit-com/famous-pony-ride)
 * [Creative Coding - Martin Kleppe](https://speakerdeck.com/aemkei/creative-coding)
+* [WebRTC 101 by Mykhailo Lieibenson](http://slides.com/z0r1k/webrtc/)
 
 
 Feel free to link your slides here!
