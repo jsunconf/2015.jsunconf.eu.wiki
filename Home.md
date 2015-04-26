@@ -13,6 +13,9 @@ Welcome to the 2015.jsunconf.eu wiki!
    * [Web Application Security in a Nutshell](http://webappsec-nutshell.kimminich.de/#/)
 * [Feature Based Development - pitfalls and possibilities](https://github.com/kaikroker/presentation-feature-based-development)
    * Please leave feedback [in the issues](https://github.com/kaikroker/presentation-feature-based-development/issues)
-
+* famo.us - with flying, burning ponies
+   * [Presentation Examples (with Slides)](https://github.com/freiheit-com/famous-pony-examples)
+   * [Example App](http://www.freiheit.com/pony)
+   * [GitHub Repo of example app](https://github.com/freiheit-com/famous-pony-ride)
 
 Feel free to link your slides here!
