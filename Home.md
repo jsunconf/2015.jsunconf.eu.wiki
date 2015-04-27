@@ -20,6 +20,7 @@ Welcome to the 2015.jsunconf.eu wiki!
 * [Creative Coding - Martin Kleppe](https://speakerdeck.com/aemkei/creative-coding)
 * [WebRTC 101 by Mykhailo Lieibenson](http://slides.com/z0r1k/webrtc/)
 * [From Big to Massive – Scalability in AngularJS Applications](https://speakerdeck.com/sfroestl/from-big-to-massive-scalability-in-angularjs-applications) by [Gernot Höflechner](https://github.com/lfdm) and [Sebastian Fröstl](https://twitter.com/sfroestl)
+* [DIY UX for Dev Teams](http://slidr.io/filtercake/diy-ux-for-dev-teams)
 
 
 Feel free to link your slides here!
