@@ -19,6 +19,7 @@ Welcome to the 2015.jsunconf.eu wiki!
    * [GitHub Repo of example app](https://github.com/freiheit-com/famous-pony-ride)
 * [Creative Coding - Martin Kleppe](https://speakerdeck.com/aemkei/creative-coding)
 * [WebRTC 101 by Mykhailo Lieibenson](http://slides.com/z0r1k/webrtc/)
+* [From Big to Massive – Scalability in AngularJS Applications](http://de.slideshare.net/sfroestl/from-big-to-massive-scalability-in-angularjs-applications) by [Gernot Höflechner](https://github.com/lfdm) and [Sebastian Fröstl](https://twitter.com/sfroestl)
 
 
 Feel free to link your slides here!
