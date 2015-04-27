@@ -22,5 +22,6 @@ Welcome to the 2015.jsunconf.eu wiki!
 * [From Big to Massive – Scalability in AngularJS Applications](https://speakerdeck.com/sfroestl/from-big-to-massive-scalability-in-angularjs-applications) by [Gernot Höflechner](https://github.com/lfdm) and [Sebastian Fröstl](https://twitter.com/sfroestl)
 * [DIY UX for Dev Teams](http://slidr.io/filtercake/diy-ux-for-dev-teams)
 * [Immutable Data Structures](http://bruderste.in/jsunconf/immutable)
+* [Server Prerendering with React and Flux](http://bruderste.in/jsunconf/prerendering) (Chrome only, sorry)
 
 Feel free to link your slides here!
