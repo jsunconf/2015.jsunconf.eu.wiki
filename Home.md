@@ -21,6 +21,6 @@ Welcome to the 2015.jsunconf.eu wiki!
 * [WebRTC 101 by Mykhailo Lieibenson](http://slides.com/z0r1k/webrtc/)
 * [From Big to Massive – Scalability in AngularJS Applications](https://speakerdeck.com/sfroestl/from-big-to-massive-scalability-in-angularjs-applications) by [Gernot Höflechner](https://github.com/lfdm) and [Sebastian Fröstl](https://twitter.com/sfroestl)
 * [DIY UX for Dev Teams](http://slidr.io/filtercake/diy-ux-for-dev-teams)
-
+* [Immutable Data Structures](http://bruderste.in/jsunconf/immutable)
 
 Feel free to link your slides here!
