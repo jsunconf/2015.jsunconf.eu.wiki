@@ -24,5 +24,6 @@ Welcome to the 2015.jsunconf.eu wiki!
 * [Immutable Data Structures](http://bruderste.in/jsunconf/immutable)
 * [Server Prerendering with React and Flux](http://bruderste.in/jsunconf/prerendering) (Chrome only, sorry)
 * [OnConnectionLost: The life of an offline web application. + War stories about generating PDFs in the browser](http://www.slideshare.net/jthoenes/onconnectionlost-the-life-of-an-offline-web-application-jsunconf-2015)
+* [Hardware hacking and web technology](https://speakerdeck.com/usefulthink/hardware-hacking-and-web-technology)
 
 Feel free to link your slides here!
