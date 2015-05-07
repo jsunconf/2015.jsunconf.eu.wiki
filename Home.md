@@ -25,5 +25,8 @@ Welcome to the 2015.jsunconf.eu wiki!
 * [Server Prerendering with React and Flux](http://bruderste.in/jsunconf/prerendering) (Chrome only, sorry)
 * [OnConnectionLost: The life of an offline web application. + War stories about generating PDFs in the browser](http://www.slideshare.net/jthoenes/onconnectionlost-the-life-of-an-offline-web-application-jsunconf-2015)
 * [Hardware hacking and web technology](https://speakerdeck.com/usefulthink/hardware-hacking-and-web-technology)
+* [ Forklift Driver to Developer in 9 Months](http://slidr.io/lewiscowper/forklift-driver-to-developer-in-9-months)
+* [Say hello to offline first](http://slidr.io/zoepage/concat-hello-to-offline-first-1)
+* [Worker as a Service](http://slidr.io/zoepage/worker-as-a-service)
 
 Feel free to link your slides here!
