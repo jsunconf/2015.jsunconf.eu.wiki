@@ -28,5 +28,6 @@ Welcome to the 2015.jsunconf.eu wiki!
 * [ Forklift Driver to Developer in 9 Months](http://slidr.io/lewiscowper/forklift-driver-to-developer-in-9-months)
 * [Say hello to offline first](http://slidr.io/zoepage/concat-hello-to-offline-first-1)
 * [Worker as a Service](http://slidr.io/zoepage/worker-as-a-service)
+* [Non-blocking Continuous Delivery Pipelines with Docker](http://lowsky.github.io/dockerMeetupSlides/)
 
 Feel free to link your slides here!
